@@ -30,9 +30,9 @@ Recently, I have integrated AI into my workflow—earning a Google certification
             </div>
 
             <div class="sidebar-actions">
-                {% if abouts.resume_attached %}
-                    <a href="{{ % static 'resume/files/resume.pdf' %}}" target="_blank" class="btn-resume">View Full Resume</a>
-                {% endif %}
+                
+                <a href="{% static 'resume/files/resume.pdf' %}" target="_blank" class="btn-resume">View Full Resume</a>
+                
                 {% if abouts.social_link %}
                     <a href="{{ abouts.social_link }}" target="_blank" class="social-link">GitHub / Social ↗</a>
                 {% endif %}

@@ -5,7 +5,6 @@ class About(models.Model):
     name = models.CharField(max_length=100)
     headline = models.CharField(max_length = 300)
     bio = models.TextField()
-    resume_attached = models.FileField(upload_to = 'resume/', storage = None)
     social_link = models.URLField(max_length = 200, blank =True)
 
     def __str__(self):

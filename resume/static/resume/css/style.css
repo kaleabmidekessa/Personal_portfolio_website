@@ -267,3 +267,112 @@ section {
         grid-template-columns: 1fr;
     }
 }
+
+/* Ensure sticky left column scrolls cleanly if height exceeds viewport */
+.left-column {
+    overflow-y: auto;
+    scrollbar-width: none; /* Firefox */
+}
+.left-column::-webkit-scrollbar {
+    display: none; /* Chrome/Safari */
+}
+
+/* Neobrutalist "LET'S CONNECT" Card */
+.connect-wrapper {
+    margin-top: 2rem;
+    max-width: 420px;
+}
+
+.say-hi-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background-color: #facc15;
+    color: #0f172a;
+    font-weight: 800;
+    font-size: 0.72rem;
+    letter-spacing: 0.05em;
+    padding: 0.3rem 0.75rem;
+    border: 2px solid #020617;
+    border-radius: 999px;
+    box-shadow: 3px 3px 0px #020617;
+    margin-bottom: 0.75rem;
+}
+
+.badge-dot {
+    background-color: #0f172a;
+    color: #facc15;
+    font-size: 0.65rem;
+    padding: 0.1rem 0.35rem;
+    border-radius: 999px;
+}
+
+.connect-card {
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: 2px solid #020617;
+    border-radius: 10px;
+    padding: 1.25rem;
+    box-shadow: 6px 6px 0px #020617;
+}
+
+.connect-title {
+    font-size: 1.55rem;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    margin: 0 0 0.3rem 0;
+    color: #020617;
+}
+
+.connect-subtitle {
+    font-size: 0.85rem;
+    color: #0f172a;
+    margin: 0 0 1rem 0;
+    font-weight: 500;
+}
+
+.connect-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.connect-row {
+    display: grid;
+    grid-template-columns: 68px 1fr 18px;
+    align-items: center;
+    padding: 0.5rem 0.75rem;
+    border: 1.5px solid #020617;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #020617;
+    background-color: rgba(255, 255, 255, 0.25);
+    transition: transform 0.12s ease, background-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+.connect-row:hover {
+    background-color: #ffffff;
+    transform: translate(-2px, -2px);
+    box-shadow: 3px 3px 0px #020617;
+}
+
+.connect-label {
+    font-family: monospace;
+    font-size: 0.75rem;
+    opacity: 0.85;
+}
+
+.connect-handle {
+    font-family: monospace;
+    font-size: 0.8rem;
+    font-weight: 700;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.connect-arrow {
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-align: right;
+}

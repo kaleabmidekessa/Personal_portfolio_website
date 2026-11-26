@@ -24,4 +24,4 @@ Then open http://127.0.0.1:8000 in your browser.
 Anybody wanting to contribute to the AI Job searching is welcomed
 
 ## Authors
-- Kaleab Midekessa
+ Kaleab Midekessa

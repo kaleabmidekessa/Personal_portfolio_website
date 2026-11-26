@@ -1,0 +1,9 @@
+pvenv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+.env
+db.sqlite3
+media/
+staticfiles/

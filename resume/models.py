@@ -3,7 +3,7 @@ from django.utils import timezone
 
 class About(models.Model):
     name = models.CharField(max_length=100)
-    headline = models.CharField(max_length = 100)
+    headline = models.CharField(max_length = 300)
     bio = models.TextField()
     resume_attached = models.FileField(upload_to = 'resume/', storage = None)
     social_link = models.URLField(max_length = 200, blank =True)
@@ -40,3 +40,16 @@ class Project(models.Model):
 
     def __str__(self):
         return self.project_title
+
+class JobOpportunity(models.Model):
+    title = models.CharField(max_length =100)
+    company = models.CharField(max_length = 200)
+    url = models.URLField(max_length = 500, unique = True)
+    description =  models.TextField()
+    match_score = models.IntegerField(null = True, blank = True, db_index = True)
+    ai_reasoning = models.TextField(blank = True)
+    is_notified = models.BooleanField(default = False, db_index = True)
+    created_at = models.DateTimeField(auto_now_add = True)
+
+    def __str__(self):
+        return self.title
